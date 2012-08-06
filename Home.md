@@ -15,10 +15,10 @@ Welcome to the HOL wiki!
 * Reference manuals from the homepage or in $HOLDIR/Manual.
 
 # Tips
-* [Writing proofs](Proof)
-* [Writing tactics](Tactic)
-* [Organising theories](Theory)
-* [Writing libraries](Library)
-* [Contributing](Contribute)
-* [Writing the wiki](Meta)
-* [Writing other documentation](Documentation)
+* [[Writing proofs|Proof]]
+* [[Writing tactics|Tactic]]
+* [[Organising theories|Theory]]
+* [[Writing libraries|Library]]
+* [[Contributing|Contribute]]
+* [[Writing the wiki|Meta]]
+* [[Writing other documentation|Documentation]]
