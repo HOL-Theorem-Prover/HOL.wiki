@@ -7,6 +7,7 @@ Welcome to the HOL wiki!
 # Community
 * Ask questions, we are friendly. And a lot of the best tips are still locked in people's heads.
 * Mailing list: https://lists.sourceforge.net/lists/listinfo/hol-info.
+* Issues/Bug reports: http://github.com/mn200/HOL/issues.
 * This wiki: http://github.com/mn200/HOL/wiki.
 
 # Help
