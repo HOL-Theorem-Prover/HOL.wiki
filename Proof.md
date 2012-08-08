@@ -14,6 +14,8 @@ a proof robust or fragile.
 * qabbrev_tac
 `
 test
+> test
+> test2
 test1
 `
 * unabbrev_all_tac
