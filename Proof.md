@@ -12,14 +12,11 @@ a proof robust or fragile.
 # Abbreviations
 * qmatch{_assum,}_abbrev_tac
 * qabbrev_tac
-`
-test
-> test
-> test2
-test1
-`
 * unabbrev_all_tac
 * markerTheory.Abbrev_def
+> 345
+> 345
+> 234
 
 # Renaming
 * qmatch{_assum,}_rename_tac
