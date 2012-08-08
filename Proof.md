@@ -1,4 +1,6 @@
-Intro...
+This page lists an number of useful tactics together with a few 
+examples that illustrate their use. We also comment on what makes 
+a proof robust or fragile. 
 
 # Rewriting and Simplification
 * rw, fs, lrw, simp, ...
