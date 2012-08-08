@@ -14,9 +14,6 @@ a proof robust or fragile.
 * qabbrev_tac
 * unabbrev_all_tac
 * markerTheory.Abbrev_def
-> 345
-> 345
-> 234
 
 # Renaming
 * qmatch{_assum,}_rename_tac
