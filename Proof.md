@@ -8,6 +8,7 @@ a proof robust or fragile.
 * ARITH_ss
 * DNF_ss
 * link to writing custom simpsets etc.
+* EQUIV_EXTRACT_ss
 
 # Abbreviations
 * qmatch{_assum,}_abbrev_tac
