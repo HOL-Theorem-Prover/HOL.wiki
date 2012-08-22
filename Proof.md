@@ -29,12 +29,17 @@ a proof robust or fragile.
 * export rewrites
 * NO_TAC, TRY, ORELSE, THEN1
 
-## ConseqConv stuff
+# ConseqConv stuff
+* CONSEQ_REWRITE_CONV / CONSEQ_REWRITE_TAC
+* DEPTH_CONSEQ_CONV / DEPTH_CONSEQ_CONV_TAC
+* EXISTS_EQ_CONSEQ_CONV / FORALL_EQ_CONSEQ_CONV
 
 # Pairs and tuple terms
 * FORALL_PROD, EXISTS_PROD, LAMBDA_PROD
 * UNCURRY
 * PairCases_on
+* PABS_ELIM_CONV
+* PABS_INTRO_CONV
 
 # Conjunctions
 * conj_asm{1,2}_tac
@@ -49,6 +54,8 @@ a proof robust or fragile.
 # Quantifiers
 * stuff like RIGHT_FORALL_IMP_THM
 * QuantHeuristics
+* QUANT_INST_ss [std_qp]
+* QUANT_INST_TAC
 
 # Interactive proof management
 * proofManagerLib.save
