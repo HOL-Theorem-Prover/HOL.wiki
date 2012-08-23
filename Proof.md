@@ -67,6 +67,10 @@ a proof robust or fragile.
 
 # Style
 
+# Sanity
+The Library Sanity allows to check theorems and whole theories with simple syntactic checks. For example,
+clashes between theorem names in different theories, dodgy variable names, forgotten or unnecessary quantification etc. can be checked.
+
 ## lcsymtacs
 * >-, >>, ...
 
