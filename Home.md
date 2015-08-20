@@ -1,7 +1,7 @@
 Welcome to the HOL wiki!
 
 # Installation
-* Homepage: http://hol.sourceforge.net.
+* Homepage: http://hol-theorem-prover.org
 * See $HOLDIR/INSTALL and the tutorial.
 
 # Community
